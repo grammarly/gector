@@ -125,7 +125,7 @@ class GecBERTModel(object):
         return preds, idx, error_probs
 
     def get_token_action(self, token, index, prob, sugg_token):
-        """Get lost of suggested actions for token."""
+        """Get list of suggested actions for token."""
         # cases when we don't need to do anything
         if prob < self.min_error_probability or sugg_token in [UNK, PAD, '$KEEP']:
             return None
@@ -230,7 +230,7 @@ class GecBERTModel(object):
             length = min(len(tokens), self.max_len)
             edits = []
 
-            # skip whole sentences if there no errors
+            # skip whole sentences if there are no errors
             if max(idxs) == 0:
                 all_results.append(tokens)
                 continue

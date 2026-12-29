@@ -27,7 +27,7 @@ python utils/preprocess_data.py -s SOURCE -t TARGET -o OUTPUT_FILE
     <th>Pretrained encoder</th>
     <th>Confidence bias</th>
     <th>Min error prob</th>
-    <th>CoNNL-2014 (test)</th>
+    <th>CoNLL-2014 (test)</th>
     <th>BEA-2019 (test)</th>
   </tr>
   <tr>
@@ -129,7 +129,7 @@ min_error_probability = 0.04
 ```
 For evaluation use [EASSE](https://github.com/feralvam/easse) package.
 
-**Note**:  The scores in the table are very close to those in the paper, but not fully match them due to the 2 reasons:
+**Note**:  The scores in the table are very close to those in the paper, but do not fully match them due to 2 reasons:
 - in the paper, we reported average scores of 4 models trained with different seeds;
 - we merged codebases for GEC and Text Simplification tasks and updated them to the newer version of transformers lib.
 
@@ -140,7 +140,7 @@ For evaluation use [EASSE](https://github.com/feralvam/easse) package.
 - LM-Critic: Language Models for Unsupervised Grammatical Error Correction [[paper](https://arxiv.org/pdf/2109.06822.pdf)][[code](https://github.com/michiyasunaga/LM-Critic)]
 
 ## Citation
-If you find this work is useful for your research, please cite our papers:
+If you find this work useful for your research, please cite our papers:
 
 #### GECToR – Grammatical Error Correction: Tag, Not Rewrite
 ```
@@ -153,7 +153,7 @@ If you find this work is useful for your research, please cite our papers:
     booktitle = "Proceedings of the Fifteenth Workshop on Innovative Use of NLP for Building Educational Applications",
     month = jul,
     year = "2020",
-    address = "Seattle, WA, USA â†’ Online",
+    address = "Seattle, WA, USA → Online",
     publisher = "Association for Computational Linguistics",
     url = "https://www.aclweb.org/anthology/2020.bea-1.16",
     pages = "163--170",

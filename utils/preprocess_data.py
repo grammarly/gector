@@ -200,7 +200,7 @@ def align_sequences(source_sent, target_sent):
         if tag == 'equal':
             continue
         elif tag == 'delete':
-            # delete all words separatly
+            # delete all words separately
             for j in range(i2 - i1):
                 edit = [(i1 + j, i1 + j + 1), '$DELETE']
                 all_edits.append(edit)
@@ -217,7 +217,7 @@ def align_sequences(source_sent, target_sent):
                 all_edits.extend(edits)
                 continue
 
-            # normalize alignments if need (make them singleton)
+            # normalize alignments if needed (make them singleton)
             _, alignments = perfect_align(source_part, target_part,
                                           insertions_allowed=0)
             for alignment in alignments:
