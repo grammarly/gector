@@ -218,27 +218,27 @@ if __name__ == '__main__':
                         default=1000)
     parser.add_argument('--n_epoch',
                         type=int,
-                        help='The number of epoch for training model.',
+                        help='The number of epochs for training model.',
                         default=20)
     parser.add_argument('--patience',
                         type=int,
-                        help='The number of epoch with any improvements'
+                        help='The number of epochs without any improvements'
                              ' on validation set.',
                         default=3)
     parser.add_argument('--skip_correct',
                         type=int,
-                        help='If set than correct sentences will be skipped '
+                        help='If set then correct sentences will be skipped '
                              'by data reader.',
                         default=1)
     parser.add_argument('--skip_complex',
                         type=int,
-                        help='If set than complex corrections will be skipped '
+                        help='If set then complex corrections will be skipped '
                              'by data reader.',
                         choices=[0, 1, 2, 3, 4, 5],
                         default=0)
     parser.add_argument('--tune_bert',
                         type=int,
-                        help='If more then 0 then fine tune bert.',
+                        help='If more than 0 then fine tune bert.',
                         default=1)
     parser.add_argument('--tag_strategy',
                         choices=['keep_one', 'merge_all'],
@@ -246,7 +246,7 @@ if __name__ == '__main__':
                         default='keep_one')
     parser.add_argument('--accumulation_size',
                         type=int,
-                        help='How many batches do you want accumulate.',
+                        help='How many batches do you want to accumulate.',
                         default=4)
     parser.add_argument('--lr',
                         type=float,

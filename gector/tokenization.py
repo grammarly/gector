@@ -23,7 +23,7 @@ def get_bpe_groups(token_offsets, bpe_offsets, input_ids, max_bpe_pieces=5):
         for i in range(last_used_bpe, bpe_size):
             start_bpe, end_bpe = bpe_offsets[i]
             if start_bpe >= start_token and end_bpe <= end_token:
-                # check if bpe_group is satisfy max_bpe_pieces constraint
+                # check if bpe_group satisfies max_bpe_pieces constraint
                 if len(bpe_group) < max_bpe_pieces:
                     bpe_group.append(i)
                 else:
@@ -42,7 +42,7 @@ def get_bpe_groups(token_offsets, bpe_offsets, input_ids, max_bpe_pieces=5):
 
 def reduce_input_ids(input_ids, bpe_groups, saved_ids,
                      max_bpe_length=80, max_bpe_pieces=5):
-    # check if sequence is satisfy max_bpe_length constraint
+    # check if sequence satisfies max_bpe_length constraint
     while len(saved_ids) > max_bpe_length:
         max_bpe_pieces -= 1
         for token_id in range(len(bpe_groups)):

@@ -98,11 +98,11 @@ if __name__ == '__main__':
                         default=5)
     parser.add_argument('--additional_confidence',
                         type=float,
-                        help='How many probability to add to $KEEP token.',
+                        help='How much probability to add to $KEEP token.',
                         default=0)
     parser.add_argument('--additional_del_confidence',
                         type=float,
-                        help='How many probability to add to $DELETE token.',
+                        help='How much probability to add to $DELETE token.',
                         default=0)
     parser.add_argument('--min_error_probability',
                         type=float,

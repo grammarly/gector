@@ -30,12 +30,12 @@ class Seq2LabelsDatasetReader(DatasetReader):
     Parameters
     ----------
     delimiters: ``dict``
-        The dcitionary with all delimeters.
+        The dictionary with all delimiters.
     token_indexers : ``Dict[str, TokenIndexer]``, optional (default=``{"tokens": SingleIdTokenIndexer()}``)
         We use this to define the input representation for the text.  See :class:`TokenIndexer`.
         Note that the `output` tags will always correspond to single token IDs based on how they
         are pre-tokenised in the data file.
-    max_len: if set than will truncate long sentences
+    max_len: if set then will truncate long sentences
     """
     # fix broken sentences mostly in Lang8
     BROKEN_SENTENCES_REGEXP = re.compile(r'\.[a-zA-RT-Z]')
@@ -112,7 +112,7 @@ class Seq2LabelsDatasetReader(DatasetReader):
             # get only first candidates for r_tags in right and the last for left
             labels = [x[0] for x in labels]
         elif self._tag_strategy == "merge_all":
-            # consider phrases as a words
+            # consider phrases as words
             pass
         else:
             raise Exception("Incorrect tag strategy")
